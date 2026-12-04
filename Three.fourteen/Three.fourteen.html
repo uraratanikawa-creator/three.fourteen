@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three. Fourteen | Step Lightly, Live Fully</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <nav>
+    <a href="#concept">Concept</a>
+    <a href="#science">Science</a>
+    <a href="#mat">Product</a>
+    <a href="#step">Step</a>
+  </nav>
+
+  <span class="nav__brand">Three. Fourteen</span>
+
+  <div class="lang">
+    <button data-l="ko">KO</button>
+    <button data-l="ja">日本語</button>
+    <button data-l="en">EN</button>
+  </div>
+</header>
+
+<!-- ① HERO：映像は videos/hero.mp4 を用意して下の <source> のコメントを外すだけ -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <img src="images/mat.jpg" alt="" class="hero__poster">
+    <video id="heroVideo" muted loop playsinline autoplay poster="images/mat.jpg">
+      <!-- <source src="videos/hero.mp4" type="video/mp4"> -->
+    </video>
+  </div>
+  <div class="hero__veil"></div>
+  <div class="hero__text">
+    <p class="eyebrow">Dawn. Day break</p>
+   <img src="images/logo.png" alt="Three. Fourteen" class="hero__logo">
+    <p class="hero__slogan">Step Lightly, Live Fully</p>
+    <p>つま先は軽く、一日は満ちたりて。</p>
+  </div>
+  <a href="#concept" class="scrollcue">scroll<span></span></a>
+</section>
+
+<div class="marquee"><div>Step Lightly, Live Fully ✿ Step Lightly, Live Fully ✿ Step Lightly, Live Fully ✿ Step Lightly, Live Fully ✿</div></div>
+
+<!-- ② CONCEPT -->
+<section class="sec concept" id="concept">
+  <p class="eyebrow reveal">01 — Concept</p>
+  <h2 class="reveal">ベッドの上で、<br>時間が溶けていく朝に。</h2>
+  <div class="pain">
+    <article class="reveal"><h3>無気力感</h3><p>一人で暮らすほど、何をしても同じ気がして、日常への関心が薄れていく。</p></article>
+    <article class="reveal" data-d="1"><h3>きっかけがない</h3><p>起きる理由がないまま、無意識にスマホへ。体を動かす動機が生まれない。</p></article>
+    <article class="reveal" data-d="2"><h3>時間の浪費</h3><p>一日中ベッドで過ごした夜、「何もできなかった」という後悔だけが残る。</p></article>
+  </div>
+  <div class="nudge reveal">
+    <p class="big">ベッドで起きる <em>Nudge</em> になるブランド。</p>
+    <p>意志の力ではなく、空間の“感覚”でそっと背中を押す。<br>無理に起こさず、自然に動きたくなる——それが Three. Fourteen のマットです。</p>
+  </div>
+</section>
+
+<!-- ③ 3.14 -->
+<section class="sec pi" id="pi">
+  <p class="eyebrow reveal">02 — Why 3.14</p>
+  <div class="pi__grid">
+    <div class="ring reveal">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" class="ring__bg"/><circle cx="100" cy="100" r="86" class="ring__bar" id="ringBar"/></svg>
+      <div class="ring__num"><b id="count">0</b><span>hours</span></div>
+    </div>
+    <div>
+      <h2 class="reveal"><span>3</span> のステップで、<br><span>14</span> 時間を取り戻す。</h2>
+      <ol class="steps">
+        <li class="reveal"><i>1</i><div><h3>感覚的な移動</h3><p>足裏に触れるやわらかさが、最初の一歩を誘う。</p></div></li>
+        <li class="reveal" data-d="1"><i>2</i><div><h3>行動の点灯</h3><p>脳に静かにスイッチが入り、「起きてみようか」が生まれる。</p></div></li>
+        <li class="reveal" data-d="2"><i>3</i><div><h3>日常の色彩化</h3><p>無彩色だった朝が、色を取り戻していく。</p></div></li>
+      </ol>
+      <p class="note reveal">14時間 ＝ 睡眠を除いた一日の活動時間</p>
+    </div>
+  </div>
+</section>
+
+<!-- ④ SCIENCE -->
+<section class="sec science" id="science">
+  <p class="eyebrow reveal">03 — Science of Waking</p>
+  <h2 class="reveal">驚かせて起こすか、<br>心地よさで目覚めるか。</h2>
+  <div class="sim reveal" id="sim" data-mode="touch">
+    <div class="sim__tabs">
+      <button data-m="alarm">音のアラーム</button>
+      <button data-m="touch" class="on">足裏からの目覚め</button>
+    </div>
+    <svg viewBox="0 0 600 160" preserveAspectRatio="none">
+      <path pathLength="1" id="pAlarm" d="M0 130 L60 128 L90 20 L115 140 L145 10 L175 125 L210 25 L250 110 L300 40 L360 90 L420 50 L600 70"/>
+      <path pathLength="1" id="pTouch" d="M0 130 C100 128 160 124 230 112 S380 80 460 62 S560 50 600 48"/>
+    </svg>
+    <p class="sim__txt" id="simTxt"></p>
+  </div>
+  <div class="evi">
+    <article class="reveal"><b>01</b><h3>音は“危険信号”になる</h3><p>突然の大音量は交感神経を急に高め、心拍や血圧、ストレスホルモンを押し上げるとされ、起床直後のだるさ（睡眠慣性）の一因になります。</p></article>
+    <article class="reveal" data-d="1"><b>02</b><h3>足裏は覚醒のセンサー</h3><p>足裏には触覚センサーが高密度に集まり、適度な圧や凹凸が脳の覚醒ネットワーク（ARAS）をおだやかに活性化すると知られています。</p></article>
+    <article class="reveal" data-d="2"><b>03</b><h3>冷たい床を、やわらかく緩衝</h3><p>起床直後の冷覚刺激は交感神経を緊張させます。ベロア・ウール等の素材が、睡眠から活動への橋渡しになります。</p></article>
+    <article class="reveal" data-d="3"><b>04</b><h3>C触覚線維と心の安定</h3><p>やわらかく温かい刺激をゆっくり感じ取る神経が、安心感を伝えます。質感が“感情のクッション”に。</p></article>
+  </div>
+  <p class="note reveal">※ デザインの考え方であり、医療効果を保証するものではありません。</p>
+</section>
+
+<!-- ⑤ MAT -->
+<section class="sec mat" id="mat">
+  <p class="eyebrow reveal">04 — Bedside Touch Mat</p>
+  <div class="mat__grid">
+    <div class="mat__photo reveal">
+      <img src="images/mat.jpg" alt="Bedside Touch Mat">
+      <button class="hot on" data-t="velvet" style="left:72%;top:23%" aria-label="ベルベット"></button>
+      <button class="hot" data-t="coir" style="left:70%;top:50%" aria-label="コイア"></button>
+      <button class="hot" data-t="wool" style="left:51%;top:71%" aria-label="ウールボール"></button>
+    </div>
+    <div class="mat__info reveal">
+      <h2>最初の“感覚のナッジ”。</h2>
+      <p>パンチニードルと手作業で仕立てた、ひとつのマットに複数の質感。足が床に触れた瞬間、体を気持ちよく目覚めさせる「覚醒スイッチ」になります。</p>
+      <div class="tex">
+        <img id="texImg" src="images/tex-velvet.jpg" alt="">
+        <div><h3 id="texName">Velvet</h3><p id="texTxt">上から押すと、しっとり沈むやさしい圧。</p></div>
+      </div>
+      <p class="note">写真上の ● をタップして質感を見る</p>
+    </div>
+  </div>
+  <div class="colors reveal">
+    <div style="--c:#D1B4BC"><span>#D1B4BC<br>夜明けの薄紅</span></div>
+    <div style="--c:#5A78B0"><span>#5A78B0<br>Blue Early Morning</span></div>
+    <div style="--c:#44552D"><span>#44552D<br>朝の草地</span></div>
+  </div>
+  <img src="images/package.jpg" alt="3.14 package" class="pack reveal">
+</section>
+
+<!-- ⑥ FINALE -->
+<section class="sec step" id="step">
+  <p class="eyebrow reveal">05 — Step</p>
+  <button class="blob" id="blob"><span id="blobTxt">踏んでみて</span></button>
+  <p class="step__msg" id="stepMsg">3回、足を置いてみてください。</p>
+  <a class="btn" href="https://www.youtube.com/watch?v=CBUp35jekNo" target="_blank" rel="noopener">Film を見る</a>
+</section>
+
+<footer><span class="logo">Three. Fourteen</span><span>Step Lightly, Live Fully — C446161 Tanikawa Urara</span></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
